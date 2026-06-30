@@ -13,6 +13,9 @@ Página HTML self-contained (un solo archivo). Mismo estilo visual que el townha
 - N°11 · Miércoles 25 de noviembre
 - N°12 · Miércoles 23 de diciembre
 
+## Acceso
+- **Google Meet (link recurrente de los townhalls):** https://meet.google.com/nii-mvyw-vod
+
 ## Cómo editar
 - Cada townhall es un bloque `.th-card` en `index.html`. Cuando un townhall tenga su propia landing, reemplazá el `<span class="th-status">…</span>` por un `<a class="th-cta" href="URL">→ Ver acciones del townhall</a>`.
 - La numeración (N°7…N°12) se asumió por la cadencia mensual a partir del N°6 de junio; ajustá si corresponde.
